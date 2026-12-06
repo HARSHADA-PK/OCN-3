@@ -48,6 +48,7 @@ The system is *instrumented* with:
 
 ## Result
 
+Thus Optiperformer software was installed and Link performance is evaluated.
 ---
 
 
