@@ -36,6 +36,16 @@ The system is *instrumented* with:
    - Use the forward/reverse buttons in the lower left to step through iterations.  
    - Note changes in received power and BER display (eye diagram, Q factor, BER) with fiber length.
 ---
+## TABULATION
+
+<img width="1384" height="876" alt="WhatsApp Image 2026-12-06 at 17 03 40" src="https://github.com/user-attachments/assets/220f4bf8-5943-4677-8d32-beff08dd8cb1" />
+
+
+## OBSERVATION
+<img width="508" height="276" alt="image" src="https://github.com/user-attachments/assets/093daf61-c9a5-4fa5-b7d8-d1bcdd3ce5fe" />
+
+<img width="320" height="249" alt="image" src="https://github.com/user-attachments/assets/b9655527-22f4-4e1e-8f05-7f42dddff80d" />
+
 ## Result
 
 ---
